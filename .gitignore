@@ -1,0 +1,23 @@
+# Dependencies
+node_modules/
+
+# Production build
+dist/
+dist-ssr/
+*.tsbuildinfo
+
+# Environment variables (NEVER commit secrets)
+.env
+.env.local
+.env.*.local
+
+# Logs & OS junk
+*.log
+.DS_Store
+Thumbs.db
+*.local
+
+# Editor
+.vscode/*
+!.vscode/extensions.json
+.idea/
